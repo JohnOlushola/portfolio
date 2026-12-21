@@ -14,14 +14,19 @@ export function Header() {
 
         <div className="mt-12 lg:mt-8 lg:leading-relaxed md:text-center text-pretty space-y-10 lg:space-y-6">
           <p>
-            I’m currently a Senior Frontend Engineer at{" "}
+            I’m currently the founding engineer at{" "}
+            <PreviewedLink href="https://materialdifference.earth">
+              Material Difference
+            </PreviewedLink>
+            , and we are building AI and software for the mining industry.
+            Before that, I was a Senior Frontend Engineer at{" "}
             <PreviewedLink
               href="https://www.transitionzero.org"
               asset="/images/TransitionZero.jpeg"
             >
               TransitionZero
             </PreviewedLink>
-            , and we are building out a no-code platform for{" "}
+            , where we built a no-code platform for{" "}
             <PreviewedLink
               href="https://transitionzero.org/products/scenario-builder"
               asset="https://res.cloudinary.com/jtolushola/video/upload/v1757309961/portfolio/Site_demo_130825_-_surface_xia01g.mp4"
@@ -57,9 +62,8 @@ export function Header() {
             >
               outdoorsy
             </PreviewedLink>{" "}
-            type and most importantly, a child of God. Lately, I’ve been
-            learning to dance Bachata and it’s been a blast. This site is my
-            little home on the internet.
+            type and most importantly, a child of God. This site is my little
+            home on the internet.
           </p>
           <p>
             Thanks for stopping by, feel free to reach out to me on{" "}
