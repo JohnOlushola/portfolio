@@ -14,7 +14,7 @@ export function Header() {
 
         <div className="mt-12 lg:mt-8 lg:leading-relaxed md:text-center text-pretty space-y-10 lg:space-y-6">
           <p>
-            I’m currently the founding engineer at{" "}
+            I’m currently a founding engineer at{" "}
             <PreviewedLink href="https://materialdifference.earth">
               Material Difference
             </PreviewedLink>
