@@ -1,0 +1,136 @@
+---
+title: Design is the decision
+publishedAt: "2026-11-24"
+summary: Code is cheap, so the decisions under it carry more weight. What a thing is for, how long it holds up, what it does when something breaks.
+---
+
+I'm bullish on design. And lately, even more so. I wrote the [short version](/notes/design) of why. This is the long one.
+
+In May 2025 Josh Miller, who runs The Browser Company, published how people actually used Arc. [Only 5.52% of daily users used more than one Space regularly](https://browsercompany.substack.com/p/letter-to-arc-members-2025). One of the team's favourite features sat at 0.4%. Arc was, in his words, "[too different, with too many new things to learn, for too little reward](https://browsercompany.substack.com/p/letter-to-arc-members-2025)." A strong team shipped a lot of good code, and the decisions under it were wrong. That was true before the code got cheap. Now that it has, the decisions are most of the work.
+
+## Design is more than the screen
+
+By design I don't mean UI. Or not only UI, or UX. I mean engineering. Machines. Planes. Everything.
+
+Design is the decision about what a thing is for and how it should behave, including when something breaks, made by whoever will answer for it. It used to happen mostly before the thing existed. Now it happens just as often between versions of it.
+
+Herbert Simon drew the line wider still: "[Engineers are not the only professional designers. Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.](https://monoskop.org/images/9/9c/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf)" That makes almost every decision design. My bet is narrower: the decisions under the screen matter more now.
+
+## Code is cheap, so design is what's left
+
+Code is cheap now. I've [said as much before](/notes/craft-still-wins). You'd think that makes design matter less. I think it puts more weight on it.
+
+For most of software's history, design was constrained by engineering. A design was only as good as what the team could afford to build. Good ideas got cut to fit a sprint. "We can't build that" ended a lot of conversations.
+
+That constraint is going away. When anyone can build the thing by lunch, the build stops being the hard part. What's left is deciding what the thing should be and how it should behave. That's design.
+
+Fred Brooks drew this split in 1986. He separated the essential work of software, deciding what the system is, from the accidental work of expressing it in code. "[The hardest single part of building a software system is deciding precisely what to build.](http://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf)" Better tools mostly shrink the accidental part. The one he thought "[attacks the essence, not the accidents](http://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf)" was rapid prototyping, because nobody can fully specify a product before building and trying some versions of it. AI may be the biggest cut to the accidental part we've had, and it makes prototypes almost free. It still can't pick which one should exist.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/fred-brooks.webp" alt="Fred Brooks, white-haired, in glasses and a pale jacket, speaking at a conference" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>Fred Brooks in Manchester, 2012. He named deciding what to build the hardest part in 1986. Photo: David Monniaux, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Frederick_Brooks_IMG_2261.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+And what's left isn't the screen. The screen is the cheapest part to change. The decisions under it are not: what the thing is for, how long it should hold up, what it does when something breaks. Planes and machines have always lived on those decisions. Software does too, it just used to hide behind the cost of building.
+
+Google's [DORA report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report) surveyed nearly 5,000 people in 2025. AI use now goes with faster delivery, and still with less stable delivery. [Faros AI](https://www.faros.ai/blog/ai-software-engineering), a vendor, studied telemetry from over 10,000 developers and found high-AI teams merging 98% more pull requests while review time rose 91%. The cost moved to checking. Checking asks whether this is the right thing after it exists. Design asks first. No study shows design is the new bottleneck. That part is my bet, not a finding. Brooks made the same bet forty years ago.
+
+## One requirement made the DC-3
+
+The Douglas DC-3 first flew in 1935. [More than 160 DC-3s and variants](https://airandspace.si.edu/air-and-space-quarterly/summer-2023/dc3-triumph) are still in service. It started with a bed. In late 1934 William Littlewood, chief engineer at American Airlines, [began redesigning the DC-2 as a sleeper](https://flagshipdetroit.org/legacy-of-the-dc-3/), and later lay in the mock-up berths to size them. The DC-2's cabin was too narrow for berths side by side, so the new cabin [grew from 66 inches to 92](https://en.wikipedia.org/wiki/Douglas_DC-3). In 1935 C.R. Smith, who ran the airline, read Douglas's engineering report and rang Donald Douglas. Two hours later Douglas had agreed to build it.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/dc3-cabin.webp" alt="The polished aluminium nose and deep, rounded fuselage of a Douglas DC-3 in Eastern Air Lines colours, hanging in a museum hall" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>The Smithsonian's DC-3, in Eastern Air Lines colours. Widened for beds, its cabin later held 21 seats. Photo: National Air and Space Museum, Smithsonian Institution, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Douglas_DC-3_-_DPLA_-_d2a69889ca4b16fbe0d66cc4af120c43_(page_3).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+Put seats in that cabin instead of beds and it carried 21 passengers to the DC-2's 14. A year after first flight, Smith called it "[the first airplane in the world that could make money just by hauling passengers](https://airandspace.si.edu/air-and-space-quarterly/summer-2023/dc3-triumph)." By 1939 DC-3s carried 90% of the world's airline traffic. A requirement for beds produced a plane that paid its way on passengers alone.
+
+## Good design plans for the bad day
+
+Many airliners carry a ram air turbine. It's a small propeller that drops out into the airflow when the engines quit, and spins in the wind to keep the essentials powered. Most passengers never know it's there. Someone designed for the worst day that plane might ever have, then made it disappear.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/ram-air-turbine.webp" alt="A ram air turbine lowered below the belly of a Boeing 757: a generator housing on a strut, with a propeller blade beneath it" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>A Boeing 757's ram air turbine, lowered on the ground. Built for a day most flights never have. Photo: Swampfoot, public domain, via <a href="https://commons.wikimedia.org/wiki/File:757_ram_air_turbine.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+That day came for Air Transat 236 on 24 August 2001. A fuel leak starved both engines of an A330 over the Atlantic with 306 people aboard. The turbine dropped from the belly and gave the crew enough hydraulic power to fly by hand. The jet [glided for 19 minutes](https://www.aopa.org/news-and-media/all-news/2005/november/pilot/dead-stick-night-landing) and landed in the Azores. Everyone survived.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/air-transat-c-gits.webp" alt="Air Transat Airbus A330 C-GITS on final approach against a blue sky, landing gear down" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>C-GITS, the A330 that glided to the Azores, back in service at Calgary in 2008. Photo: RAF-YYC, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>, cropped, via <a href="https://commons.wikimedia.org/wiki/File:Air_transat_A-330_C-GITS_%22Azores_Glider%22_(2849436157).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+Now the opposite. Boeing's 737 MAX carried a flight control system called MCAS. It was first designed to trim the nose down by at most 0.6 degrees, triggered by angle of attack and G-force together. In 2016, a third of the way through flight testing, engineers [raised it to 2.5 degrees per activation at low speed and dropped the G-force trigger](https://www.adn.com/nation-world/2019/06/27/the-inside-story-of-mcas-how-boeings-737-max-system-gained-power-and-lost-safeguards/). From then on a single angle-of-attack sensor could fire it, again and again. Two crashes, in 2018 and 2019, killed 346 people. The software did what it was specified to do. The specification trusted one sensor on a plane that had two.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/lion-air-610-flight-data.webp" alt="Flight data plot of Lion Air Flight 610: the left and right angle-of-attack traces run about 21 degrees apart, automatic nose-down trim pulses repeat across the flight, and the altitude drops at the end" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>Lion Air 610. The left sensor read about 21 degrees above the right, and the automatic nose-down trim kept firing. Chart: Indonesia's National Transportation Safety Committee (KNKT), public domain, via <a href="https://commons.wikimedia.org/wiki/File:KNKT.18.10.33.04_Final_Report.pdf" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+Both were decisions made years before the day they mattered. As Dieter Rams puts it, "[Nothing must be arbitrary or left to chance.](https://www.vitsoe.com/gb/about/good-design)" Software is no different. The empty state, the slow network, the failed save. Good design has an answer for each, and you only notice when it's missing.
+
+<figure style="width:min(92vw,1024px);margin-left:50%;transform:translateX(-50%);margin-top:2.5em;margin-bottom:2.5em">
+  <img src="/images/design-is-the-decision/braun-sk4.webp" alt="A Braun SK 4 radio-phonograph in a museum: a white metal case with slotted speaker grilles, pale wooden ends, and a record on the turntable" style="width:100%;display:block;border-radius:12px" />
+  <figcaption>Braun SK 4, 1956, by Dieter Rams and Hans Gugelot. Every slot and control is where it is for a reason. Photo: Alf van Beem, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via <a href="https://commons.wikimedia.org/wiki/File:1956_Braun_Phonosuper_SK4_Schneewittchensarg.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+## Taste decays, then moves
+
+The best argument against all this, and Shrivu Shankar makes it well, is that design gets cheap too. Taste, he writes, is "[a decaying edge, only valuable relative to a rising baseline](https://blog.sshh.io/p/taste-is-not-a-moat)." Companies pay people to encode their judgement into systems, and then the system owns it. "[The people calling taste a moat are right that it matters. They're wrong that it's yours to keep.](https://blog.sshh.io/p/taste-is-not-a-moat)"
+
+He's partly right, and it's worth sitting with. Taste does decay once it's written down. Yesterday's judgement becomes today's default, and whatever edge it gave you is gone. Some of what I've called design will get cheap. The screen will. A model can suggest a backup propeller or a second sensor, and a company can bake both into its defaults.
+
+But that's the edge decaying, not the taste. Taste is seeing what's right for a situation nobody has encoded yet, and there is always a next one. So taste doesn't die. It has to keep moving.
+
+What doesn't encode is answering for it. Someone still has to decide this plane needs a backup propeller, and own the day it fires. Karri Saarinen at Linear names the trap: "[mistaking generated form for solved problems](https://linear.app/now/output-isn-t-design)." A rising baseline raises what anyone can make. It doesn't decide what should exist.
+
+## Anyone deciding is designing
+
+None of this needs a designer title. The engineer deciding what a save does when the network drops is designing.
+
+When building is cheap, the deepest decision is whether there should be a tool at all. Simon's designers change situations, and a situation can change with no new artifact. Most people never wanted support software. They wanted the ticket resolved. Alex Rampell at a16z put the shift in three words: "[Software becomes labor.](https://a16z.com/ai-turns-capital-to-labor/)" The answering doesn't move with the work. In 2024 a tribunal held [Air Canada liable for its chatbot's wrong answer](https://barrysookman.com/2024/02/16/moffatt-v-air-canada-a-misrepresentation-by-an-ai-chatbot/).
+
+Whoever decides the app shouldn't exist and a note will do is designing too. I did that with my workout log: a note, and a model that reads it and tells me what to beat. A service, not a tool.
+
+----
+
+The making got cheap. The deciding did not.
+
+Design!
+
+---
+
+## References
+
+**Books and papers**
+
+- [The Sciences of the Artificial](https://monoskop.org/images/9/9c/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf), Herbert A. Simon, 3rd edition, 1996. Chapter 5 is where "everyone designs" comes from, and it is short.
+- [No Silver Bullet: Essence and Accidents of Software Engineering](http://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf), Fred Brooks, 1986. The essential and accidental split is still the clearest way to see what AI changes.
+- [Ten principles for good design](https://www.vitsoe.com/gb/about/good-design), Dieter Rams, late 1970s. Ten lines that hold up better than most books on design.
+
+**Cases**
+
+- [Letter to Arc members 2025](https://browsercompany.substack.com/p/letter-to-arc-members-2025), Josh Miller, The Browser Company, 2025. A founder explaining, with numbers, why a well-made product did not land.
+- [Triumph of the Gooney Bird](https://airandspace.si.edu/air-and-space-quarterly/summer-2023/dc3-triumph), Mark Strauss, Smithsonian Air and Space Quarterly, 2023. The DC-3's record and C.R. Smith's line about making money.
+- [Legacy of the DC-3](https://flagshipdetroit.org/legacy-of-the-dc-3/), Flagship Detroit Foundation, undated. The sleeper requirement, Littlewood in the berths, and the phone call.
+- [Douglas DC-3](https://en.wikipedia.org/wiki/Douglas_DC-3), Wikipedia, continuously updated. The specifications, including the cabin going from 66 to 92 inches.
+- [Dead-Stick Night Landing](https://www.aopa.org/news-and-media/all-news/2005/november/pilot/dead-stick-night-landing), AOPA Pilot, 2005. The Air Transat 236 report read by pilots, minute by minute.
+- [The inside story of MCAS](https://www.adn.com/nation-world/2019/06/27/the-inside-story-of-mcas-how-boeings-737-max-system-gained-power-and-lost-safeguards/), Dominic Gates and Mike Baker, The Seattle Times, 2019. How one change, made partway through testing, removed a safeguard.
+- [Moffatt v. Air Canada: A Misrepresentation by an AI Chatbot](https://barrysookman.com/2024/02/16/moffatt-v-air-canada-a-misrepresentation-by-an-ai-chatbot/), Barry Sookman, 2024. The tribunal's reasoning on who answers for what a chatbot says.
+
+**People and the present**
+
+- [Announcing the 2025 DORA Report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), Nathen Harvey, Google Cloud, 2025. The largest survey of AI and software delivery: faster, and less stable.
+- [The AI Productivity Paradox](https://www.faros.ai/blog/ai-software-engineering), Faros AI, 2025. Vendor data, but the rise in review time is hard to ignore.
+- [Taste Is Not a Moat](https://blog.sshh.io/p/taste-is-not-a-moat), Shrivu Shankar, 2026. The strongest case against this essay.
+- [Output isn't design](https://linear.app/now/output-isn-t-design), Karri Saarinen, Linear, 2026. A designer on the gap between generated form and a solved problem.
+- [Input Coffee, Output Code: How AI Will Turn Capital into Labor](https://a16z.com/ai-turns-capital-to-labor/), Alex Rampell, a16z, 2024. Where "software becomes labor" comes from.
+
+**Further reading**
+
+- [AI leads a service as software paradigm shift](https://foundationcapital.com/ai-service-as-software/), Joanne Chen and Jaya Gupta, Foundation Capital, 2024. Names the shift from selling tools to selling outcomes, and says the seller then owns the result.
+- [To Engineer Is Human](https://archive.org/details/to-engineer-is-human-the-role-of-failure-in-successful-design_compress), Henry Petroski, 1985. Engineering design as the prevention of failure, with every design a hypothesis about the bad day.
+- [The Reflective Practitioner](https://andymatuschak.org/files/papers/Schon%20-%20The%20Reflective%20Practitioner.pdf), Donald Schön, 1983. Setting the problem "is not itself a technical problem", which is the part that stays human.
+- [Design Q&A](https://web.archive.org/web/20190420112431/http://www.eamesoffice.com/the-work/design-q-a-text/), Charles and Ray Eames, 1972. "What are the boundaries of problems?", plus a 1972 answer on whether computers will replace designers.
